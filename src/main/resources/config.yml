@@ -1,0 +1,8 @@
+# Every setting can also be edited with /spawnbulletin in game.
+enabled: true
+# Plain text, 1–160 characters. {player} is the joining player's in-game name.
+message: 'Welcome, {player}! Check the notice board near spawn.'
+# A six-digit RGB color. Keep the quotes around the leading #.
+color: '#C3EC9F'
+# Send to the joining player only. Valid options are actionbar and chat.
+channel: actionbar

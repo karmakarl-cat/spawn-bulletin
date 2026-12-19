@@ -1,0 +1,14 @@
+name: SpawnBulletin
+version: 1.0.0
+main: dev.blockworks.bulletin.SpawnBulletin
+api-version: '1.21.11'
+description: A private welcome bulletin for joining players with a native admin dialog.
+commands:
+  spawnbulletin:
+    description: Open the bulletin editor or reload its configuration.
+    usage: /spawnbulletin [reload]
+    permission: spawnbulletin.admin
+permissions:
+  spawnbulletin.admin:
+    description: Edit and reload the welcome bulletin.
+    default: op
